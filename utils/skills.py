@@ -1,0 +1,35 @@
+# utils/skills.py
+
+SKILLS = [
+
+    "python",
+    "sql",
+    "machine learning",
+    "deep learning",
+    "tensorflow",
+    "pytorch",
+    "nlp",
+    "data analysis",
+    "pandas",
+    "numpy",
+    "scikit-learn",
+    "streamlit",
+    "flask",
+    "fastapi",
+    "mongodb",
+    "postgresql",
+    "mysql",
+    "power bi",
+    "tableau",
+    "excel",
+    "langchain",
+    "llamaindex",
+    "docker",
+    "git",
+    "github",
+    "aws",
+    "azure",
+    "java",
+    "c++",
+    "javascript"
+]
